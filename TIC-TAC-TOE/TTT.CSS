@@ -138,3 +138,45 @@
     object-fit: contain;
     border-radius: 0;
 }
+
+.diff{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 2rem;
+    padding-bottom: 1rem;
+    font-size: larger;
+}
+
+#diff{
+    background-color: rgb(53, 97, 99);
+    color: #f2e9e4;
+    width: fit-content;
+    border-radius: 3rem;
+    border: 2px solid brown;
+    margin: 1rem;
+    padding: 1rem;
+    font-size: 2rem;
+}
+
+.diffS{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+
+#diff:hover{
+    cursor: pointer;
+    opacity: 60%;
+}
+
+.GAMEMODE{
+    display: flex;
+    align-items:center;
+    justify-content:center ;
+}
+
+.gamemode{
+    font-size: 1.8rem;
+}
