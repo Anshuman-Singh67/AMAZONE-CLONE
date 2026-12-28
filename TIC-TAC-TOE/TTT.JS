@@ -87,7 +87,7 @@ let compPlay = (choice) => {
         boxes[choose - 1].innerHTML =
             '<img src="images/circle.png" alt="Circle" class="img">';
 
-check_winner(UserC, CompC);
+    check_winner(UserC, CompC);
 
     CompTurn = false;
 
